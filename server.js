@@ -9,7 +9,7 @@ dotenv.config();
 const app = express();
 
 // ✅ Enable CORS for all origins (or you can restrict to your frontend)
-app.use(cors());
+app.use(cors({ origin: "*" }));
 
 // ✅ Body parser
 app.use(express.json());
